@@ -35,11 +35,16 @@ nav:
       - 并查集: data_structures/disjoint_set_union.md
       - 树状数组: data_structures/fenwick.md
       - 线段树: data_structures/segment_tree.md
+      - 稀疏表: data_structures/sparse-table.md
+      - 分块: data_structures/sqrt_decomposition.md
   - 图论:
       - 广度优先搜索（BFS）: graph/breadth-first-search.md
+      - 0-1 BFS: graph/01_bfs.md
       - 深度优先搜索（DFS）: graph/depth-first-search.md
       - Dijkstra 最短路: graph/dijkstra.md
+      - 稀疏图 Dijkstra: graph/dijkstra_sparse.md
       - Kruskal 最小生成树: graph/mst_kruskal.md
+      - Prim 最小生成树: graph/mst_prim.md
       - Bellman–Ford 最短路: graph/bellman_ford.md
       - Floyd–Warshall 全源最短路: graph/all-pair-shortest-path-floyd-warshall.md
       - 拓扑排序: graph/topological-sort.md

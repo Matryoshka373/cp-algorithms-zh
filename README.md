@@ -19,6 +19,8 @@
 | Binary Exponentiation | 快速幂（二进制幂） |
 | Segment Tree | 线段树 |
 | Fenwick Tree / Binary Indexed Tree | 树状数组 |
+| Sparse Table | 稀疏表 |
+| Sqrt Decomposition | 分块（平方分解） |
 | Lowest Common Ancestor (LCA) | 最近公共祖先 |
 | Strongly Connected Components (SCC) | 强连通分量 |
 | Breadth-First Search (BFS) | 广度优先搜索 |
@@ -38,11 +40,16 @@
 - [x] 并查集
 - [x] 树状数组
 - [x] 线段树基础
+- [x] 稀疏表
+- [x] 分块（平方分解）
 - [x] 广度优先搜索（BFS）
+- [x] 0-1 BFS
 - [x] 深度优先搜索（DFS）
 - [x] 二分查找
 - [x] Dijkstra 单源最短路
+- [x] 稀疏图 Dijkstra
 - [x] Kruskal 最小生成树
+- [x] Prim 最小生成树
 - [x] Bellman–Ford 单源最短路
 - [x] Floyd–Warshall 全源最短路
 - [x] 拓扑排序
