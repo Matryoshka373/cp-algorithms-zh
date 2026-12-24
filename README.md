@@ -64,6 +64,10 @@
 | String Hashing | 字符串哈希 |
 | Rabin–Karp | Rabin–Karp 字符串匹配 |
 | Manacher | Manacher 回文算法 |
+| Aho–Corasick | AC 自动机 |
+| Suffix Array | 后缀数组 |
+| Suffix Automaton | 后缀自动机 |
+| Expression Parsing | 表达式解析 |
 | Matrix Rank | 矩阵的秩 |
 | Gaussian Elimination | 高斯消元 |
 
@@ -103,6 +107,10 @@
 - [x] 字符串哈希
 - [x] Rabin–Karp
 - [x] Manacher
+- [x] Aho–Corasick 自动机
+- [x] 后缀数组
+- [x] 后缀自动机
+- [x] 表达式解析
 
 ### 组合数学
 - [x] 二项式系数

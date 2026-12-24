@@ -61,6 +61,10 @@ nav:
       - 字符串哈希: string/string-hashing.md
       - Rabin–Karp: string/rabin-karp.md
       - Manacher: string/manacher.md
+      - Aho–Corasick 自动机: string/aho_corasick.md
+      - 后缀数组: string/suffix-array.md
+      - 后缀自动机: string/suffix-automaton.md
+      - 表达式解析: string/expression_parsing.md
   - 组合数学:
       - 二项式系数: combinatorics/binomial-coefficients.md
       - Catalan 数: combinatorics/catalan-numbers.md
