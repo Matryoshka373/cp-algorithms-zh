@@ -38,6 +38,8 @@ nav:
   - 图论:
       - 广度优先搜索（BFS）: graph/breadth-first-search.md
       - 深度优先搜索（DFS）: graph/depth-first-search.md
+      - Dijkstra 最短路: graph/dijkstra.md
+      - Kruskal 最小生成树: graph/mst_kruskal.md
   - 数值方法:
       - 二分查找: num_methods/binary_search.md
 
