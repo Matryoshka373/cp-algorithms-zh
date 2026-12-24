@@ -53,6 +53,8 @@ nav:
   - 线性代数:
       - 矩阵的秩: linear_algebra/rank-matrix.md
       - Gauss–Jordan 解方程组: linear_algebra/linear-system-gauss.md
+      - 高斯消元计算行列式: linear_algebra/determinant-gauss.md
+      - LU 分解计算行列式: linear_algebra/determinant-kraut.md
   - 字符串:
       - 前缀函数与 KMP: string/prefix-function.md
       - Z 函数: string/z-function.md
