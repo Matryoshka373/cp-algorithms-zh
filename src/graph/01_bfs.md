@@ -5,72 +5,60 @@ tags:
 
 # 0-1 BFS
 
-0-1 BFS 用于求解边权只有 \(0\) 或 \(1\) 的图上的单源最短路。它是 Dijkstra 算法在特殊边权条件下的优化版本。
-
-普通 BFS 适用于所有边权相同的图；若边权只可能为 \(0\) 或 \(1\)，可以利用双端队列进一步优化。
+0-1 BFS 用于边权只有 \(0\) 或 \(1\) 的图上的单源最短路。它可以把普通 Dijkstra 的优先队列替换为双端队列，从而在线性时间内求出所有最短距离。
 
 ## 核心思想
 
-Dijkstra 使用优先队列维护当前距离最小的顶点。对于 0-1 图，队列中的候选距离具有特殊结构：
+Dijkstra 每次取出当前距离最小的顶点。对于 0/1 权图，从顶点 \(v\) 出发：
+- 若边权为 \(0\)，新距离不变，应优先处理；
+- 若边权为 \(1\)，新距离增加一，应放到稍后处理。
 
-- 经过权值为 \(0\) 的边，距离不变；
-- 经过权值为 \(1\) 的边，距离增加 \(1\)。
-
-因此不需要通用优先队列，只需使用双端队列 deque：
-
-- 松弛一条权值为 \(0\) 的边时，把新顶点加入队首；
-- 松弛一条权值为 \(1\) 的边时，把新顶点加入队尾。
-
-这使得距离较小的状态优先处理，同时保持操作的常数时间。
+因此使用 deque：
+- 松弛边权为 \(0\) 的边时，将目标顶点 push_front；
+- 松弛边权为 \(1\) 的边时，将目标顶点 push_back。
 
 ## 实现
 
-假设图使用邻接表存储，每条边表示为目标顶点和边权的二元组。
-
 ~~~cpp
-const int INF = 1'000'000'000;
-
 vector<int> zero_one_bfs(
-    int s,
-    const vector<vector<pair<int, int>>>& adj
+    int n, const vector<vector<pair<int, int>>>& adj, int source
 ) {
-    int n = (int)adj.size();
-    vector<int> d(n, INF);
-    deque<int> q;
+    const int INF = 1e9;
+    vector<int> dist(n, INF);
+    deque<int> dq;
 
-    d[s] = 0;
-    q.push_front(s);
+    dist[source] = 0;
+    dq.push_front(source);
 
-    while (!q.empty()) {
-        int v = q.front();
-        q.pop_front();
+    while (!dq.empty()) {
+        int v = dq.front();
+        dq.pop_front();
 
-        for (auto [u, w] : adj[v]) {
-            if (d[v] + w < d[u]) {
-                d[u] = d[v] + w;
+        for (auto [to, w] : adj[v]) {
+            if (dist[to] > dist[v] + w) {
+                dist[to] = dist[v] + w;
                 if (w == 0)
-                    q.push_front(u);
+                    dq.push_front(to);
                 else
-                    q.push_back(u);
+                    dq.push_back(to);
             }
         }
     }
-    return d;
+    return dist;
 }
 ~~~
 
-这里的边权必须确实只有 \(0\) 和 \(1\)。若边权包含其他非负整数，应使用 Dijkstra 等一般算法。
-
 ## 正确性直觉
 
-队列始终优先处理当前距离较小的候选顶点。距离为 \(d\) 的顶点通过零权边产生的状态仍为 \(d\)，被放到队首；通过一权边产生的状态为 \(d+1\)，被放到队尾。因此队列的处理顺序与 Dijkstra 的最小距离优先原则一致。
+双端队列中的候选距离按非降顺序处理：当前顶点距离为 \(d\)，经零权边得到的状态距离仍为 \(d\)，被放到队首；经单位权边得到的距离为 \(d+1\)，被放到队尾。因此与 Dijkstra 的贪心顺序一致。
+
+实现假设所有边权确实只可能为 0 或 1。若边权为任意非负数，应使用 Dijkstra。
 
 ## 复杂度
 
-每条边在其起点被处理时检查一次，每个顶点在距离改善时可能被重新加入双端队列。对 0-1 BFS，可得到 \(O(n+m)\) 的时间复杂度和 \(O(n+m)\) 的图存储空间。
+每条边在成功松弛时会触发常数次队列操作。对于 0/1 权图，算法时间复杂度为 \(O(V+E)\)，空间复杂度为 \(O(V)\)（不计输入邻接表）。
 
 ## 相关算法
 
-- [广度优先搜索（BFS）](breadth-first-search.md)：无权图最短路。
-- [Dijkstra 单源最短路](dijkstra.md)：非负权图最短路。
-- [稀疏图上的 Dijkstra](dijkstra_sparse.md)：利用堆或有序集合优化。
+- [Dijkstra 最短路](dijkstra.md)
+- [Bellman–Ford](bellman_ford.md)

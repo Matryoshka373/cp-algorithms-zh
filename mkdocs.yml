@@ -61,6 +61,11 @@ nav:
       - 网络最大流与最小割: graph/flow.md
       - Dinic 最大流: graph/dinic.md
       - 强定向: graph/strong-orientation.md
+      - 0-1 BFS: graph/01_bfs.md
+      - Bellman–Ford: graph/bellman_ford.md
+      - Floyd–Warshall: graph/all-pair-shortest-path-floyd-warshall.md
+      - 拓扑排序: graph/topological-sort.md
+      - 倍增 LCA: graph/lca_binary_lifting.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
   - 数值方法:

@@ -39,6 +39,10 @@
 | Maximum Flow / Minimum Cut | 最大流最小割 |
 | Negative Cycle | 负权环 |
 | Strong Orientation | 强定向 |
+| 0-1 BFS | 0-1 BFS 最短路 |
+| Bellman–Ford | Bellman–Ford 最短路 |
+| Floyd–Warshall | Floyd–Warshall 多源最短路 |
+| Lowest Common Ancestor | 最近公共祖先 |
 | Treap | 树堆 / 笛卡尔树 |
 | Sqrt Tree | 平方树 |
 | Rollback Data Structure | 可回滚数据结构 |
@@ -140,6 +144,11 @@
 - [x] 网络最大流与最小割
 - [x] Dinic 最大流
 - [x] 无向图强定向
+- [x] 0-1 BFS
+- [x] Bellman–Ford 最短路
+- [x] Floyd–Warshall 多源最短路
+- [x] 拓扑排序
+- [x] 倍增 LCA
 
 ### 数值方法
 - [x] 牛顿法求根
