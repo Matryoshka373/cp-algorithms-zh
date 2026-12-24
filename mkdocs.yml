@@ -122,6 +122,9 @@ nav:
       - Lyndon 分解: string/lyndon_factorization.md
       - Main–Lorentz 重复串算法: string/main_lorentz.md
       - Ukkonen 后缀树: string/suffix-tree-ukkonen.md
+      - 离散对数: algebra/discrete-log.md
+      - 原根: algebra/primitive-root.md
+      - 离散根: algebra/discrete-root.md
   - 组合数学:
       - 二项式系数: combinatorics/binomial-coefficients.md
       - Catalan 数: combinatorics/catalan-numbers.md
