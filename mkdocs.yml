@@ -21,9 +21,16 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.expand
+    - navigation.path
     - navigation.top
+    - navigation.footer
+    - toc.follow
     - search.suggest
+    - search.highlight
+    - search.share
     - content.code.copy
+    - content.tabs.link
 
 repo_url: https://github.com/Matryoshka373/cp-algorithms-zh
 repo_name: Matryoshka373/cp-algorithms-zh
@@ -38,9 +45,9 @@ nav:
       - preview.md
       - tags.md
   - 数据结构:
-      - binary_heap.md
-      - prefix-sum.md
-      - trie.md
+      - data_structures/binary_heap.md
+      - data_structures/prefix-sum.md
+      - data_structures/trie.md
       - data_structures/deleting_in_log_n.md
       - data_structures/disjoint_set_union.md
       - data_structures/fenwick.md
@@ -166,7 +173,7 @@ nav:
       - string/suffix-tree-ukkonen.md
       - string/z-function.md
   - 数论与代数:
-      - number-theoretic-transform.md
+      - algebra/number-theoretic-transform.md
       - algebra/all-submasks.md
       - algebra/balanced-ternary.md
       - algebra/big-integer.md

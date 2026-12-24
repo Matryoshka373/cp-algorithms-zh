@@ -21,11 +21,6 @@
   mix-blend-mode: normal;
 }
 
-/* Move primary sidebar to the right */
-.md-sidebar--primary {
-  order: 100;
-}
-
 /* For proper rendering of contribution meta */
 .metadata{
   list-style:none;
@@ -270,3 +265,78 @@ mjx-container > mjx-assistive-mml {
 [data-md-color-scheme="slate"] .md-typeset :is(.admonition, details).bug { --cp-admonition-bar: #d84f66; }
 [data-md-color-scheme="slate"] .md-typeset :is(.admonition, details).example { --cp-admonition-bar: #7863d8; }
 [data-md-color-scheme="slate"] .md-typeset :is(.admonition, details).quote { --cp-admonition-bar: #9e9e9e; }
+
+
+/* GitBook-inspired documentation layout:
+   left navigation, centered article, and right-side table of contents. */
+.md-grid {
+  max-width: 96rem;
+}
+
+.md-sidebar--primary {
+  width: 16rem;
+}
+
+.md-sidebar--secondary {
+  width: 13rem;
+}
+
+.md-content {
+  max-width: none;
+}
+
+.md-content__inner {
+  max-width: 52rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+
+.md-sidebar--primary .md-nav__title {
+  font-weight: 650;
+}
+
+.md-nav__link {
+  border-radius: .35rem;
+}
+
+.md-nav__link:hover {
+  background: var(--md-default-fg-color--lightest);
+}
+
+.md-nav__link--active {
+  font-weight: 650;
+}
+
+.md-typeset h1 {
+  font-weight: 700;
+  letter-spacing: -.025em;
+}
+
+.md-typeset h2 {
+  margin-top: 2.2em;
+  padding-bottom: .3em;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  font-weight: 650;
+}
+
+.md-typeset code {
+  border-radius: .25rem;
+}
+
+.md-typeset pre > code {
+  border-radius: .45rem;
+}
+
+.md-search__form {
+  border-radius: .55rem;
+}
+
+.md-footer-meta {
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+@media screen and (max-width: 76.1875em) {
+  .md-content__inner {
+    padding-inline: 1rem;
+  }
+}
