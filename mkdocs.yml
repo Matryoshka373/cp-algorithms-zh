@@ -57,6 +57,10 @@ nav:
       - 强连通分量: graph/strongly-connected-components.md
       - 2-SAT: graph/2SAT.md
       - 欧拉路径与欧拉回路: graph/eulerian_path.md
+      - 负权环检测: graph/finding-negative-cycle-in-graph.md
+      - 网络最大流与最小割: graph/flow.md
+      - Dinic 最大流: graph/dinic.md
+      - 强定向: graph/strong-orientation.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
   - 数值方法:

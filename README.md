@@ -35,6 +35,10 @@
 | Strongly Connected Components | 强连通分量 |
 | 2-SAT | 2-SAT 布尔可满足性 |
 | Eulerian Path | 欧拉路径 |
+| Dinic's Algorithm | Dinic 最大流 |
+| Maximum Flow / Minimum Cut | 最大流最小割 |
+| Negative Cycle | 负权环 |
+| Strong Orientation | 强定向 |
 | Treap | 树堆 / 笛卡尔树 |
 | Sqrt Tree | 平方树 |
 | Rollback Data Structure | 可回滚数据结构 |
@@ -132,6 +136,10 @@
 - [x] 强连通分量
 - [x] 2-SAT
 - [x] 欧拉路径与欧拉回路
+- [x] 负权环检测
+- [x] 网络最大流与最小割
+- [x] Dinic 最大流
+- [x] 无向图强定向
 
 ### 数值方法
 - [x] 牛顿法求根
