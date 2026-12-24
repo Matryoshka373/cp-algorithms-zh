@@ -70,6 +70,7 @@ nav:
       - 最小费用最大流: graph/min_cost_flow.md
       - Prim 最小生成树: graph/mst_prim.md
       - 重链剖分: graph/hld.md
+      - 带上下界需求的网络流: graph/flow_with_demands.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
   - 数值方法:
