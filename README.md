@@ -31,6 +31,10 @@
 | Topological Sorting | 拓扑排序 |
 | Bipartite Graph | 二分图 |
 | Connected Components | 连通分量 |
+| Bridges and Articulation Points | 桥与割点 |
+| Strongly Connected Components | 强连通分量 |
+| 2-SAT | 2-SAT 布尔可满足性 |
+| Eulerian Path | 欧拉路径 |
 | Treap | 树堆 / 笛卡尔树 |
 | Sqrt Tree | 平方树 |
 | Rollback Data Structure | 可回滚数据结构 |
@@ -112,6 +116,10 @@
 - [x] 拓扑排序
 - [x] 二分图判定
 - [x] 连通分量
+- [x] 桥与割点
+- [x] 强连通分量
+- [x] 2-SAT
+- [x] 欧拉路径与欧拉回路
 
 ### 数值方法
 - [x] 牛顿法求根

@@ -53,6 +53,10 @@ nav:
       - Bellman–Ford 最短路: graph/bellman_ford.md
       - Floyd–Warshall 全源最短路: graph/all-pair-shortest-path-floyd-warshall.md
       - 拓扑排序: graph/topological-sort.md
+      - 桥与割点: graph/bridge-searching.md
+      - 强连通分量: graph/strongly-connected-components.md
+      - 2-SAT: graph/2SAT.md
+      - 欧拉路径与欧拉回路: graph/eulerian_path.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
   - 数值方法:
