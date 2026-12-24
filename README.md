@@ -55,6 +55,10 @@
 | Catalan Numbers | Catalan 数 |
 | Inclusion–Exclusion | 容斥原理 |
 | Stars and Bars | 隔板法 |
+| Generating Combinations | 生成组合 |
+| Burnside's Lemma | Burnside 引理 |
+| Labeled Graphs | 标号图计数 |
+| Bishops on a Chessboard | 棋盘放置象 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -86,6 +90,10 @@
 - [x] 括号序列
 - [x] 容斥原理
 - [x] 隔板法
+- [x] 生成 K-组合
+- [x] Burnside 引理与 Pólya 计数
+- [x] 标号图计数
+- [x] 棋盘放置象
 
 ### 动态规划
 - [x] 动态规划入门

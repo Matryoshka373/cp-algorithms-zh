@@ -56,6 +56,10 @@ nav:
       - 括号序列: combinatorics/bracket_sequences.md
       - 容斥原理: combinatorics/inclusion-exclusion.md
       - 隔板法: combinatorics/stars_and_bars.md
+      - 生成 K-组合: combinatorics/generating_combinations.md
+      - Burnside 引理与 Pólya 计数: combinatorics/burnside.md
+      - 标号图计数: combinatorics/counting_labeled_graphs.md
+      - 棋盘放置象: combinatorics/bishops-on-chessboard.md
   - 动态规划:
       - 动态规划入门: dynamic_programming/intro-to-dp.md
       - 背包问题: dynamic_programming/knapsack.md
