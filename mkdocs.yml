@@ -44,6 +44,9 @@ nav:
       - Treap（树堆）: data_structures/treap.md
   - 图论:
       - 广度优先搜索（BFS）: graph/breadth-first-search.md
+          - Edmonds–Karp 最大流: graph/edmonds_karp.md
+          - 图中找环: graph/finding-cycle.md
+          - 点分治: graph/centroid_decomposition.md
       - 0-1 BFS: graph/01_bfs.md
       - 深度优先搜索（DFS）: graph/depth-first-search.md
       - Dijkstra 最短路: graph/dijkstra.md
