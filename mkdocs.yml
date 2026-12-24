@@ -56,6 +56,11 @@ nav:
       - 扩展欧几里得算法: algebra/extended-euclid-algorithm.md
       - 埃拉托斯特尼筛法: algebra/sieve-of-eratosthenes.md
       - 模逆元: algebra/module-inverse.md
+      - 欧拉函数: algebra/phi-function.md
+      - 质因数分解: algebra/factorization.md
+      - 素性测试: algebra/primality_tests.md
+      - 约数个数与约数和: algebra/divisors.md
+      - Fibonacci 数列: algebra/fibonacci-numbers.md
   - 数值方法:
       - 二分查找: num_methods/binary_search.md
 

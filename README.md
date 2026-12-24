@@ -36,6 +36,11 @@
 | Extended Euclidean Algorithm | 扩展欧几里得算法 |
 | Sieve of Eratosthenes | 埃拉托斯特尼筛法 |
 | Modular Multiplicative Inverse | 模逆元 |
+| Euler's Totient Function | 欧拉函数 |
+| Prime Factorization | 质因数分解 |
+| Primality Test | 素性测试 |
+| Divisor Count / Sum | 约数个数与约数和 |
+| Fibonacci Numbers | Fibonacci 数列 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -67,6 +72,11 @@
 - [x] 扩展欧几里得算法
 - [x] 埃拉托斯特尼筛法
 - [x] 模逆元
+- [x] 欧拉函数
+- [x] 质因数分解
+- [x] 素性测试
+- [x] 约数个数与约数和
+- [x] Fibonacci 数列
 
 ### 站点基础
 - [x] 中文首页、导航和 MkDocs 配置
