@@ -158,6 +158,11 @@ nav:
       - 阶乘中质因子指数: algebra/factorial-divisors.md
       - 格雷码: algebra/gray-code.md
       - Garner 算法: algebra/garners-algorithm.md
+      - 高精度整数: algebra/big-integer.md
+      - 位运算技巧: algebra/bit-manipulation.md
+      - 连分数: algebra/continued-fractions.md
+      - 模 2 的幂下的特殊快速幂: algebra/factoring-exp.md
+      - 多项式与形式幂级数: algebra/polynomial.md
   - 组合数学:
       - 二项式系数: combinatorics/binomial-coefficients.md
       - Catalan 数: combinatorics/catalan-numbers.md
