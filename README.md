@@ -341,3 +341,10 @@ mkdocs serve
 ## 自动检查
 
 GitHub Actions 会运行 `scripts/check_internal_links.py`，检查 Markdown 内部链接、图片和 HTML 资源引用是否指向仓库中存在的文件。
+
+
+## GitHub Pages 发布
+
+当前站点使用 MkDocs Material，构建输出目录为 `public/`。首次发布需要在仓库的 **Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**，随后在 **Actions → Deploy documentation to GitHub Pages → Run workflow** 手动运行部署工作流。发布地址为：
+
+https://matryoshka373.github.io/cp-algorithms-zh/
