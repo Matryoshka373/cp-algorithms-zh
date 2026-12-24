@@ -106,6 +106,14 @@ nav:
       - 线段并集长度: geometry/length-of-segments-union.md
       - 曼哈顿距离: geometry/manhattan-distance.md
       - 三角形有向面积: geometry/oriented-triangle-area.md
+      - 简单多边形面积入口: geometry/area-of-simple-polygon.md
+      - 线段相交判定: geometry/check-segments-intersection.md
+      - 半平面交兼容入口: geometry/halfplane-intersection.md
+      - 扫描线寻找相交线段: geometry/intersecting_segments.md
+      - 直线相交兼容入口: geometry/lines-intersection.md
+      - 最近点对兼容入口: geometry/nearest_points.md
+      - Pick 定理兼容入口: geometry/picks-theorem.md
+      - 线段完整交集: geometry/segments-intersection.md
   - 博弈论:
       - Sprague–Grundy 定理与 Nim: game_theory/sprague-grundy-nim.md
       - 图上的博弈: game_theory/games_on_graphs.md
