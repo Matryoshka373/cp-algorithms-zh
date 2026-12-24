@@ -114,6 +114,10 @@ nav:
       - 最近点对兼容入口: geometry/nearest_points.md
       - Pick 定理兼容入口: geometry/picks-theorem.md
       - 线段完整交集: geometry/segments-intersection.md
+      - 平面图的面: geometry/planar.md
+      - 平面划分中的点定位: geometry/point-location.md
+      - 由线段构造直线: geometry/segment-to-line.md
+      - 垂直分解: geometry/vertical_decomposition.md
   - 博弈论:
       - Sprague–Grundy 定理与 Nim: game_theory/sprague-grundy-nim.md
       - 图上的博弈: game_theory/games_on_graphs.md
