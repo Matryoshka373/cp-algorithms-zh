@@ -38,6 +38,9 @@ nav:
       - preview.md
       - tags.md
   - 数据结构:
+      - binary_heap.md
+      - prefix-sum.md
+      - trie.md
       - data_structures/deleting_in_log_n.md
       - data_structures/disjoint_set_union.md
       - data_structures/fenwick.md
@@ -163,6 +166,7 @@ nav:
       - string/suffix-tree-ukkonen.md
       - string/z-function.md
   - 数论与代数:
+      - number-theoretic-transform.md
       - algebra/all-submasks.md
       - algebra/balanced-ternary.md
       - algebra/big-integer.md
