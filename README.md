@@ -320,7 +320,7 @@
 - [x] 保留上游 CC BY-SA 4.0 许可证
 - [x] 为上游所有算法文章和 4 个协作/站点辅助 Markdown 页面建立中文对应页
 - [x] 覆盖上游图论、几何、数论及全部其他算法目录的原始 Markdown 路径
-- [x] 迁移上游 src/ 下的 115 个非 Markdown 图片、图标、样式与脚本资源，并保留原始相对路径
+- [x] 迁移上游 src/ 下的 94 个上游 src/ 非 Markdown 图片、图标、样式与脚本资源，并保留原始相对路径
 - [ ] 全站内部链接、图片和代码示例回归检查
 - [ ] 构建通过并部署公开文档站点
 
@@ -334,3 +334,8 @@ mkdocs serve
 ## 参与项目
 
 欢迎通过 [GitHub 仓库](https://github.com/Matryoshka373/cp-algorithms-zh) 提交勘误、术语建议和翻译改进。提交翻译时请注明对应的上游文章链接。
+
+
+## 自动检查
+
+GitHub Actions 会运行 `scripts/check_internal_links.py`，检查 Markdown 内部链接、图片和 HTML 资源引用是否指向仓库中存在的文件。
