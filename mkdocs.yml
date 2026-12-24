@@ -72,6 +72,10 @@ nav:
       - MEX: sequences/mex.md
       - 最长递增子序列: sequences/longest_increasing_subsequence.md
       - 区间最值查询（RMQ）: sequences/rmq.md
+  - 调度算法:
+      - 单机任务调度: schedules/schedule_one_machine.md
+      - 双机流水车间调度: schedules/schedule_two_machines.md
+      - 带截止时间的任务调度: schedules/schedule-with-completion-duration.md
   - 线性代数:
       - 矩阵的秩: linear_algebra/rank-matrix.md
       - Gauss–Jordan 解方程组: linear_algebra/linear-system-gauss.md
