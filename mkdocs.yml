@@ -73,6 +73,12 @@ nav:
       - 带上下界需求的网络流: graph/flow_with_demands.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
+  - 其他专题:
+      - 15 数码问题: others/15-puzzle.md
+      - Josephus 问题: others/josephus_problem.md
+      - 最大子段和: others/maximum_average_segment.md
+      - Stern–Brocot 树与 Farey 序列: others/stern_brocot_tree_farey_sequences.md
+      - Floyd 判圈算法: others/tortoise_and_hare.md
   - 数值方法:
       - 牛顿法求根: num_methods/roots_newton.md
       - Simpson 数值积分: num_methods/simpson-integration.md
