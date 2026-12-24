@@ -50,6 +50,8 @@ nav:
       - 拓扑排序: graph/topological-sort.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
+  - 线性代数:
+      - 矩阵的秩: linear_algebra/rank-matrix.md
   - 字符串:
       - 前缀函数与 KMP: string/prefix-function.md
       - Z 函数: string/z-function.md
