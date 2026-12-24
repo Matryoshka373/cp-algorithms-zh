@@ -51,6 +51,8 @@
 | Longest Increasing Subsequence | 最长递增子序列 |
 | Divide and Conquer DP | 动态规划分治优化 |
 | Knuth Optimization | Knuth 优化 |
+| Binomial Coefficient | 二项式系数 |
+| Catalan Numbers | Catalan 数 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -75,6 +77,10 @@
 - [x] 拓扑排序
 - [x] 二分图判定
 - [x] 连通分量
+
+### 组合数学
+- [x] 二项式系数
+- [x] Catalan 数
 
 ### 动态规划
 - [x] 动态规划入门
