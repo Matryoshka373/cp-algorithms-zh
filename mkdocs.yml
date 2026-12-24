@@ -47,6 +47,9 @@ nav:
           - Edmonds–Karp 最大流: graph/edmonds_karp.md
           - 图中找环: graph/finding-cycle.md
           - 点分治: graph/centroid_decomposition.md
+          - Prüfer 编码: graph/pruefer_code.md
+          - 次小生成树: graph/second_best_mst.md
+          - Kirchhoff 矩阵树定理: graph/kirchhoff-theorem.md
       - 0-1 BFS: graph/01_bfs.md
       - 深度优先搜索（DFS）: graph/depth-first-search.md
       - Dijkstra 最短路: graph/dijkstra.md
