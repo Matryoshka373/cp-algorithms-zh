@@ -75,6 +75,9 @@
 | Main–Lorentz Algorithm | Main–Lorentz 重复串检测 |
 | Ukkonen Suffix Tree | Ukkonen 后缀树 |
 | Matrix Rank | 矩阵的秩 |
+| Sprague–Grundy | SG 函数 |
+| MEX | 最小未出现非负整数 |
+| Order Statistics | 第 k 小元素 |
 | Newton's Method | 牛顿法 |
 | Simpson's Rule | Simpson 数值积分 |
 | Simulated Annealing | 模拟退火 |
@@ -115,6 +118,16 @@
 - [x] Simpson 数值积分
 - [x] 模拟退火
 - [x] 三分搜索
+
+### 博弈论
+- [x] Sprague–Grundy 定理与 Nim
+- [x] 图上的博弈
+
+### 序列算法
+- [x] 第 k 小元素
+- [x] MEX
+- [x] 最长递增子序列导航
+- [x] 区间最值查询导航
 
 ### 线性代数
 - [x] 矩阵的秩

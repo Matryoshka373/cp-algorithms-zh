@@ -60,6 +60,14 @@ nav:
       - Simpson 数值积分: num_methods/simpson-integration.md
       - 模拟退火: num_methods/simulated_annealing.md
       - 三分搜索: num_methods/ternary_search.md
+  - 博弈论:
+      - Sprague–Grundy 定理与 Nim: game_theory/sprague-grundy-nim.md
+      - 图上的博弈: game_theory/games_on_graphs.md
+  - 序列算法:
+      - 第 k 小元素: sequences/k-th.md
+      - MEX: sequences/mex.md
+      - 最长递增子序列: sequences/longest_increasing_subsequence.md
+      - 区间最值查询（RMQ）: sequences/rmq.md
   - 线性代数:
       - 矩阵的秩: linear_algebra/rank-matrix.md
       - Gauss–Jordan 解方程组: linear_algebra/linear-system-gauss.md
