@@ -79,6 +79,11 @@
 | Main–Lorentz Algorithm | Main–Lorentz 重复串检测 |
 | Ukkonen Suffix Tree | Ukkonen 后缀树 |
 | Matrix Rank | 矩阵的秩 |
+| Line Intersection | 直线相交 |
+| Segment Intersection | 线段相交 |
+| Convex Hull | 凸包 |
+| Point in Polygon | 点在多边形内 |
+| Polygon Area | 多边形面积 |
 | Sprague–Grundy | SG 函数 |
 | MEX | 最小未出现非负整数 |
 | Order Statistics | 第 k 小元素 |
@@ -126,6 +131,13 @@
 - [x] Simpson 数值积分
 - [x] 模拟退火
 - [x] 三分搜索
+
+### 计算几何
+- [x] 直线相交
+- [x] 线段相交
+- [x] 凸包
+- [x] 点在多边形内
+- [x] 多边形面积
 
 ### 博弈论
 - [x] Sprague–Grundy 定理与 Nim
