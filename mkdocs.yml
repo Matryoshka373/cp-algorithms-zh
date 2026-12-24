@@ -65,6 +65,9 @@ nav:
       - 后缀数组: string/suffix-array.md
       - 后缀自动机: string/suffix-automaton.md
       - 表达式解析: string/expression_parsing.md
+      - Lyndon 分解: string/lyndon_factorization.md
+      - Main–Lorentz 重复串算法: string/main_lorentz.md
+      - Ukkonen 后缀树: string/suffix-tree-ukkonen.md
   - 组合数学:
       - 二项式系数: combinatorics/binomial-coefficients.md
       - Catalan 数: combinatorics/catalan-numbers.md

@@ -68,6 +68,9 @@
 | Suffix Array | 后缀数组 |
 | Suffix Automaton | 后缀自动机 |
 | Expression Parsing | 表达式解析 |
+| Lyndon Factorization | Lyndon 分解 |
+| Main–Lorentz Algorithm | Main–Lorentz 重复串检测 |
+| Ukkonen Suffix Tree | Ukkonen 后缀树 |
 | Matrix Rank | 矩阵的秩 |
 | Gaussian Elimination | 高斯消元 |
 
@@ -111,6 +114,9 @@
 - [x] 后缀数组
 - [x] 后缀自动机
 - [x] 表达式解析
+- [x] Lyndon 分解
+- [x] Main–Lorentz 重复串检测
+- [x] Ukkonen 后缀树
 
 ### 组合数学
 - [x] 二项式系数
