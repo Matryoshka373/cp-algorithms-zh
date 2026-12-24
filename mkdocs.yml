@@ -99,6 +99,13 @@ nav:
       - 多边形边界格点数: geometry/lattice-points.md
       - Pick 定理: geometry/pick-theorem.md
       - 简单多边形面积: geometry/area-of-a-simple-polygon.md
+      - 计算几何基础: geometry/basic-geometry.md
+      - 凸包优化与 Li Chao Tree: geometry/convex_hull_trick.md
+      - 最小覆盖圆: geometry/enclosing-circle.md
+      - Delaunay 三角剖分与 Voronoi 图: geometry/delaunay.md
+      - 线段并集长度: geometry/length-of-segments-union.md
+      - 曼哈顿距离: geometry/manhattan-distance.md
+      - 三角形有向面积: geometry/oriented-triangle-area.md
   - 博弈论:
       - Sprague–Grundy 定理与 Nim: game_theory/sprague-grundy-nim.md
       - 图上的博弈: game_theory/games_on_graphs.md
