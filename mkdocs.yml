@@ -52,6 +52,7 @@ nav:
       - 连通分量: graph/search-for-connected-components.md
   - 线性代数:
       - 矩阵的秩: linear_algebra/rank-matrix.md
+      - Gauss–Jordan 解方程组: linear_algebra/linear-system-gauss.md
   - 字符串:
       - 前缀函数与 KMP: string/prefix-function.md
       - Z 函数: string/z-function.md

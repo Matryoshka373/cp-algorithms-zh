@@ -65,6 +65,7 @@
 | Rabin–Karp | Rabin–Karp 字符串匹配 |
 | Manacher | Manacher 回文算法 |
 | Matrix Rank | 矩阵的秩 |
+| Gaussian Elimination | 高斯消元 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -92,6 +93,7 @@
 
 ### 线性代数
 - [x] 矩阵的秩
+- [x] Gauss–Jordan 消元求解线性方程组
 
 ### 字符串
 - [x] 前缀函数与 KMP
