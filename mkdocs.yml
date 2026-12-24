@@ -55,6 +55,11 @@ nav:
       - 拓扑排序: graph/topological-sort.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
+  - 数值方法:
+      - 牛顿法求根: num_methods/roots_newton.md
+      - Simpson 数值积分: num_methods/simpson-integration.md
+      - 模拟退火: num_methods/simulated_annealing.md
+      - 三分搜索: num_methods/ternary_search.md
   - 线性代数:
       - 矩阵的秩: linear_algebra/rank-matrix.md
       - Gauss–Jordan 解方程组: linear_algebra/linear-system-gauss.md

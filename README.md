@@ -75,6 +75,10 @@
 | Main–Lorentz Algorithm | Main–Lorentz 重复串检测 |
 | Ukkonen Suffix Tree | Ukkonen 后缀树 |
 | Matrix Rank | 矩阵的秩 |
+| Newton's Method | 牛顿法 |
+| Simpson's Rule | Simpson 数值积分 |
+| Simulated Annealing | 模拟退火 |
+| Ternary Search | 三分搜索 |
 | Gaussian Elimination | 高斯消元 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
@@ -105,6 +109,12 @@
 - [x] 拓扑排序
 - [x] 二分图判定
 - [x] 连通分量
+
+### 数值方法
+- [x] 牛顿法求根
+- [x] Simpson 数值积分
+- [x] 模拟退火
+- [x] 三分搜索
 
 ### 线性代数
 - [x] 矩阵的秩
