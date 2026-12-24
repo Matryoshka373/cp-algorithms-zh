@@ -29,6 +29,18 @@ repo_name: Matryoshka373/cp-algorithms-zh
 edit_uri: edit/main/src/
 copyright: 原始内容及改编内容遵循 <a href="https://creativecommons.org/licenses/by-sa/4.0/">知识共享署名-相同方式共享 4.0 国际许可协议</a>。上游项目：<a href="https://github.com/cp-algorithms/cp-algorithms">cp-algorithms contributors</a>。
 
+nav:
+  - 首页: index.md
+  - 数据结构:
+      - 并查集: data_structures/disjoint_set_union.md
+      - 树状数组: data_structures/fenwick.md
+      - 线段树: data_structures/segment_tree.md
+  - 图论:
+      - 广度优先搜索（BFS）: graph/breadth-first-search.md
+      - 深度优先搜索（DFS）: graph/depth-first-search.md
+  - 数值方法:
+      - 二分查找: num_methods/binary_search.md
+
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
@@ -43,12 +55,8 @@ markdown_extensions:
   - toc:
       permalink: true
 
-plugins:
-  - search
-  - tags
-  - literate-nav:
-      nav_file: navigation.md
-  - macros
+extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
 
 extra:
   social:
