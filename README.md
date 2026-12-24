@@ -53,6 +53,8 @@
 | Knuth Optimization | Knuth 优化 |
 | Binomial Coefficient | 二项式系数 |
 | Catalan Numbers | Catalan 数 |
+| Inclusion–Exclusion | 容斥原理 |
+| Stars and Bars | 隔板法 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -81,6 +83,9 @@
 ### 组合数学
 - [x] 二项式系数
 - [x] Catalan 数
+- [x] 括号序列
+- [x] 容斥原理
+- [x] 隔板法
 
 ### 动态规划
 - [x] 动态规划入门

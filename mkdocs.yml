@@ -53,6 +53,9 @@ nav:
   - 组合数学:
       - 二项式系数: combinatorics/binomial-coefficients.md
       - Catalan 数: combinatorics/catalan-numbers.md
+      - 括号序列: combinatorics/bracket_sequences.md
+      - 容斥原理: combinatorics/inclusion-exclusion.md
+      - 隔板法: combinatorics/stars_and_bars.md
   - 动态规划:
       - 动态规划入门: dynamic_programming/intro-to-dp.md
       - 背包问题: dynamic_programming/knapsack.md
