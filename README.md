@@ -59,6 +59,11 @@
 | Burnside's Lemma | Burnside 引理 |
 | Labeled Graphs | 标号图计数 |
 | Bishops on a Chessboard | 棋盘放置象 |
+| Prefix Function / KMP | 前缀函数与 KMP |
+| Z Function | Z 函数 |
+| String Hashing | 字符串哈希 |
+| Rabin–Karp | Rabin–Karp 字符串匹配 |
+| Manacher | Manacher 回文算法 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -83,6 +88,13 @@
 - [x] 拓扑排序
 - [x] 二分图判定
 - [x] 连通分量
+
+### 字符串
+- [x] 前缀函数与 KMP
+- [x] Z 函数
+- [x] 字符串哈希
+- [x] Rabin–Karp
+- [x] Manacher
 
 ### 组合数学
 - [x] 二项式系数

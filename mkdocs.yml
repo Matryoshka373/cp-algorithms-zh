@@ -50,6 +50,12 @@ nav:
       - 拓扑排序: graph/topological-sort.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
+  - 字符串:
+      - 前缀函数与 KMP: string/prefix-function.md
+      - Z 函数: string/z-function.md
+      - 字符串哈希: string/string-hashing.md
+      - Rabin–Karp: string/rabin-karp.md
+      - Manacher: string/manacher.md
   - 组合数学:
       - 二项式系数: combinatorics/binomial-coefficients.md
       - Catalan 数: combinatorics/catalan-numbers.md
