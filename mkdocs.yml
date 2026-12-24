@@ -50,6 +50,12 @@ nav:
       - 拓扑排序: graph/topological-sort.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
+  - 动态规划:
+      - 动态规划入门: dynamic_programming/intro-to-dp.md
+      - 背包问题: dynamic_programming/knapsack.md
+      - 最长递增子序列: dynamic_programming/longest_increasing_subsequence.md
+      - 分治优化: dynamic_programming/divide-and-conquer-dp.md
+      - Knuth 优化: dynamic_programming/knuth-optimization.md
   - 数论与代数:
       - 快速幂: algebra/binary-exp.md
       - 欧几里得算法: algebra/euclid-algorithm.md

@@ -46,6 +46,11 @@
 | Chinese Remainder Theorem (CRT) | 中国剩余定理 |
 | Linear Sieve | 线性筛 |
 | Factorial Modulo Prime | 阶乘模质数 |
+| Dynamic Programming | 动态规划 |
+| 0-1 Knapsack | 0-1 背包 |
+| Longest Increasing Subsequence | 最长递增子序列 |
+| Divide and Conquer DP | 动态规划分治优化 |
+| Knuth Optimization | Knuth 优化 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -70,6 +75,13 @@
 - [x] 拓扑排序
 - [x] 二分图判定
 - [x] 连通分量
+
+### 动态规划
+- [x] 动态规划入门
+- [x] 背包问题
+- [x] 最长递增子序列（LIS）
+- [x] 分治优化
+- [x] Knuth 优化
 
 ### 数论与代数
 - [x] 快速幂（二进制幂）
