@@ -70,6 +70,11 @@ nav:
       - 凸包: geometry/convex-hull.md
       - 点在多边形内: geometry/point-in-poly.md
       - 多边形面积: geometry/polygon-area.md
+      - 圆与直线相交: geometry/circle-line-intersection.md
+      - 两圆相交: geometry/circle-circle-intersection.md
+      - 两圆公切线: geometry/tangents-to-two-circles.md
+      - 点在凸多边形内: geometry/point-in-convex-polygon.md
+      - Minkowski 和: geometry/minkowski.md
   - 博弈论:
       - Sprague–Grundy 定理与 Nim: game_theory/sprague-grundy-nim.md
       - 图上的博弈: game_theory/games_on_graphs.md
