@@ -43,6 +43,10 @@
 | Bellman–Ford | Bellman–Ford 最短路 |
 | Floyd–Warshall | Floyd–Warshall 多源最短路 |
 | Lowest Common Ancestor | 最近公共祖先 |
+| Bipartite Matching | 二分图匹配 |
+| Min-Cost Flow | 最小费用最大流 |
+| Prim's Algorithm | Prim 最小生成树 |
+| Heavy-Light Decomposition | 重链剖分 |
 | Treap | 树堆 / 笛卡尔树 |
 | Sqrt Tree | 平方树 |
 | Rollback Data Structure | 可回滚数据结构 |
@@ -149,6 +153,10 @@
 - [x] Floyd–Warshall 多源最短路
 - [x] 拓扑排序
 - [x] 倍增 LCA
+- [x] 二分图最大匹配（Kuhn）
+- [x] 最小费用最大流
+- [x] Prim 最小生成树
+- [x] 重链剖分
 
 ### 数值方法
 - [x] 牛顿法求根
