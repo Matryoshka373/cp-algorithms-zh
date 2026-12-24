@@ -24,6 +24,11 @@
 | Breadth-First Search (BFS) | 广度优先搜索 |
 | Depth-First Search (DFS) | 深度优先搜索 |
 | Binary Search | 二分查找 |
+| Bellman–Ford | Bellman–Ford 最短路 |
+| Floyd–Warshall | Floyd–Warshall 全源最短路 |
+| Topological Sorting | 拓扑排序 |
+| Bipartite Graph | 二分图 |
+| Connected Components | 连通分量 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -36,13 +41,20 @@
 - [x] 广度优先搜索（BFS）
 - [x] 深度优先搜索（DFS）
 - [x] 二分查找
+- [x] Dijkstra 单源最短路
+- [x] Kruskal 最小生成树
+- [x] Bellman–Ford 单源最短路
+- [x] Floyd–Warshall 全源最短路
+- [x] 拓扑排序
+- [x] 二分图判定
+- [x] 连通分量
 
 ### 站点基础
 - [x] 中文首页、导航和 MkDocs 配置
 - [x] GitHub Actions 文档构建工作流
 - [x] 保留上游 CC BY-SA 4.0 许可证
 - [ ] 完整迁移上游所有文章、图片、代码资源和站点文件
-- [ ] 翻译剩余算法文章
+- [ ] 翻译剩余算法文章（上游 src/ 共有约 170 篇 Markdown 页面）
 - [ ] 全站内部链接、图片和代码示例检查
 - [ ] 构建通过并部署公开文档站点
 

@@ -40,6 +40,11 @@ nav:
       - 深度优先搜索（DFS）: graph/depth-first-search.md
       - Dijkstra 最短路: graph/dijkstra.md
       - Kruskal 最小生成树: graph/mst_kruskal.md
+      - Bellman–Ford 最短路: graph/bellman_ford.md
+      - Floyd–Warshall 全源最短路: graph/all-pair-shortest-path-floyd-warshall.md
+      - 拓扑排序: graph/topological-sort.md
+      - 二分图判定: graph/bipartite-check.md
+      - 连通分量: graph/search-for-connected-components.md
   - 数值方法:
       - 二分查找: num_methods/binary_search.md
 
