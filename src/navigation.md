@@ -3,59 +3,15 @@ search:
   exclude: true
 ---
 
-- 首页
-    - [项目主页](index.md)
-    - [导航](navigation.md)
-    - [标签索引](tags.md)
-    - [贡献指南](contrib.md)
-    - [行为准则](code_of_conduct.md)
-    - [文章预览](preview.md)
-- 代数
-    - [二进制快速幂](algebra/binary-exp.md)
-    - [欧几里得算法（最大公约数）](algebra/euclid-algorithm.md)
-    - [扩展欧几里得算法](algebra/extended-euclid-algorithm.md)
-    - [线性丢番图方程](algebra/linear-diophantine-equation.md)
-    - [斐波那契数](algebra/fibonacci-numbers.md)
-    - [埃拉托斯特尼筛法](algebra/sieve-of-eratosthenes.md)
-    - [线性筛](algebra/prime-sieve-linear.md)
+# 导航
+
+- [首页](index.md)
 - 数据结构
     - [并查集](data_structures/disjoint_set_union.md)
     - [树状数组](data_structures/fenwick.md)
     - [线段树](data_structures/segment_tree.md)
-    - [稀疏表](data_structures/sparse-table.md)
-    - [Treap 树](data_structures/treap.md)
-- 动态规划
-    - [动态规划简介](dynamic_programming/intro-to-dp.md)
-    - [背包问题](dynamic_programming/knapsack.md)
-    - [最长递增子序列](dynamic_programming/longest_increasing_subsequence.md)
-    - [分治优化 DP](dynamic_programming/divide-and-conquer-dp.md)
-    - [Knuth 优化](dynamic_programming/knuth-optimization.md)
-- 字符串
-    - [字符串哈希](string/string-hashing.md)
-    - [Rabin–Karp 字符串匹配](string/rabin-karp.md)
-    - [KMP 前缀函数](string/prefix-function.md)
-    - [Z 函数](string/z-function.md)
-    - [后缀数组](string/suffix-array.md)
-    - [AC 自动机](string/aho_corasick.md)
-- 线性代数
-    - [高斯消元与线性方程组](linear_algebra/linear-system-gauss.md)
-    - [矩阵的秩](linear_algebra/rank-matrix.md)
-- 组合数学
-    - [二项式系数](combinatorics/binomial-coefficients.md)
-    - [卡特兰数](combinatorics/catalan-numbers.md)
-    - [容斥原理](combinatorics/inclusion-exclusion.md)
-- 数值方法
-    - [二分查找](num_methods/binary_search.md)
-    - [三分查找](num_methods/ternary_search.md)
-- 几何
-    - [基础几何](geometry/basic-geometry.md)
-    - [凸包](geometry/convex-hull.md)
 - 图论
     - [广度优先搜索（BFS）](graph/breadth-first-search.md)
     - [深度优先搜索（DFS）](graph/depth-first-search.md)
-    - [强连通分量](graph/strongly-connected-components.md)
-    - [Dijkstra 最短路](graph/dijkstra.md)
-    - [Bellman–Ford 最短路](graph/bellman_ford.md)
-    - [Floyd–Warshall 全源最短路](graph/all-pair-shortest-path-floyd-warshall.md)
-    - [Prim 最小生成树](graph/mst_prim.md)
-    - [Kruskal 最小生成树](graph/mst_kruskal.md)
+- 数值方法
+    - [二分查找](num_methods/binary_search.md)
