@@ -32,179 +32,173 @@ copyright: 原始内容及改编内容遵循 <a href="https://creativecommons.or
 nav:
   - 首页: index.md
   - 数据结构:
+      - 离线删除与回滚: data_structures/deleting_in_log_n.md
       - 并查集: data_structures/disjoint_set_union.md
       - 树状数组: data_structures/fenwick.md
+      - 随机化可并堆: data_structures/randomized_heap.md
       - 线段树: data_structures/segment_tree.md
       - 稀疏表: data_structures/sparse-table.md
       - 分块: data_structures/sqrt_decomposition.md
-      - 最小栈与最小队列: data_structures/stack_queue_modification.md
-      - 随机化可并堆: data_structures/randomized_heap.md
-      - 离线删除与回滚: data_structures/deleting_in_log_n.md
       - Sqrt Tree: data_structures/sqrt-tree.md
+      - 最小栈与最小队列: data_structures/stack_queue_modification.md
       - Treap（树堆）: data_structures/treap.md
   - 图论:
-      - 广度优先搜索（BFS）: graph/breadth-first-search.md
-          - Edmonds–Karp 最大流: graph/edmonds_karp.md
-          - 图中找环: graph/finding-cycle.md
-          - 点分治: graph/centroid_decomposition.md
-          - Prüfer 编码: graph/pruefer_code.md
-          - 次小生成树: graph/second_best_mst.md
-          - Kirchhoff 矩阵树定理: graph/kirchhoff-theorem.md
       - 0-1 BFS: graph/01_bfs.md
+      - 2-SAT: graph/2SAT.md
+      - Floyd–Warshall 全源最短路: graph/all-pair-shortest-path-floyd-warshall.md
+      - Bellman–Ford 最短路: graph/bellman_ford.md
+      - bipartite check: graph/bipartite-check.md
+      - 广度优先搜索（BFS）: graph/breadth-first-search.md
+      - 桥与割点: graph/bridge-searching.md
+      - 点分治: graph/centroid_decomposition.md
       - 深度优先搜索（DFS）: graph/depth-first-search.md
+      - dijkstra sparse: graph/dijkstra_sparse.md
       - Dijkstra 最短路: graph/dijkstra.md
-      - 稀疏图 Dijkstra: graph/dijkstra_sparse.md
+      - Dinic 最大流: graph/dinic.md
+      - Edmonds–Karp 最大流: graph/edmonds_karp.md
+      - 欧拉路径与欧拉回路: graph/eulerian_path.md
+      - 图中找环: graph/finding-cycle.md
+      - 负权环检测: graph/finding-negative-cycle-in-graph.md
+      - flow with demands: graph/flow_with_demands.md
+      - 网络最大流与最小割: graph/flow.md
+      - 重链剖分: graph/hld.md
+      - Kirchhoff 矩阵树定理: graph/kirchhoff-theorem.md
+      - 二分图最大匹配: graph/kuhn_maximum_bipartite_matching.md
+      - 倍增 LCA: graph/lca_binary_lifting.md
+      - 最小费用最大流: graph/min_cost_flow.md
       - Kruskal 最小生成树: graph/mst_kruskal.md
       - Prim 最小生成树: graph/mst_prim.md
-      - Bellman–Ford 最短路: graph/bellman_ford.md
-      - Floyd–Warshall 全源最短路: graph/all-pair-shortest-path-floyd-warshall.md
-      - 拓扑排序: graph/topological-sort.md
-      - 桥与割点: graph/bridge-searching.md
-      - 强连通分量: graph/strongly-connected-components.md
-      - 2-SAT: graph/2SAT.md
-      - 欧拉路径与欧拉回路: graph/eulerian_path.md
-      - 负权环检测: graph/finding-negative-cycle-in-graph.md
-      - 网络最大流与最小割: graph/flow.md
-      - Dinic 最大流: graph/dinic.md
+      - Prüfer 编码: graph/pruefer_code.md
+      - search for connected components: graph/search-for-connected-components.md
+      - 次小生成树: graph/second_best_mst.md
       - 强定向: graph/strong-orientation.md
-      - 0-1 BFS: graph/01_bfs.md
-      - Bellman–Ford: graph/bellman_ford.md
-      - Floyd–Warshall: graph/all-pair-shortest-path-floyd-warshall.md
+      - 强连通分量: graph/strongly-connected-components.md
       - 拓扑排序: graph/topological-sort.md
-      - 倍增 LCA: graph/lca_binary_lifting.md
-      - 二分图最大匹配: graph/kuhn_maximum_bipartite_matching.md
-      - 最小费用最大流: graph/min_cost_flow.md
-      - Prim 最小生成树: graph/mst_prim.md
-      - 重链剖分: graph/hld.md
-      - 带上下界需求的网络流: graph/flow_with_demands.md
-      - 二分图判定: graph/bipartite-check.md
-      - 连通分量: graph/search-for-connected-components.md
-  - 其他专题:
-      - 15 数码问题: others/15-puzzle.md
-      - Josephus 问题: others/josephus_problem.md
-      - 最大子段和: others/maximum_average_segment.md
-      - Stern–Brocot 树与 Farey 序列: others/stern_brocot_tree_farey_sequences.md
-      - Floyd 判圈算法: others/tortoise_and_hare.md
-  - 数值方法:
-      - 牛顿法求根: num_methods/roots_newton.md
-      - Simpson 数值积分: num_methods/simpson-integration.md
-      - 模拟退火: num_methods/simulated_annealing.md
-      - 三分搜索: num_methods/ternary_search.md
   - 计算几何:
+      - 简单多边形面积: geometry/area-of-a-simple-polygon.md
+      - 简单多边形面积入口: geometry/area-of-simple-polygon.md
+      - 计算几何基础: geometry/basic-geometry.md
+      - 线段相交判定: geometry/check-segments-intersection.md
+      - 两圆相交: geometry/circle-circle-intersection.md
+      - 圆与直线相交: geometry/circle-line-intersection.md
+      - 最近点对: geometry/closest_pair.md
+      - 凸包优化与 Li Chao Tree: geometry/convex_hull_trick.md
+      - 凸包: geometry/convex-hull.md
+      - Delaunay 三角剖分与 Voronoi 图: geometry/delaunay.md
+      - 最小覆盖圆: geometry/enclosing-circle.md
+      - 半平面交: geometry/halfplane-intersection.md
+      - 扫描线寻找相交线段: geometry/intersecting_segments.md
       - 直线相交: geometry/intersection-of-lines.md
       - 线段相交: geometry/intersection-of-segments.md
-      - 凸包: geometry/convex-hull.md
-      - 点在多边形内: geometry/point-in-poly.md
-      - 多边形面积: geometry/polygon-area.md
-      - 圆与直线相交: geometry/circle-line-intersection.md
-      - 两圆相交: geometry/circle-circle-intersection.md
-      - 两圆公切线: geometry/tangents-to-two-circles.md
-      - 点在凸多边形内: geometry/point-in-convex-polygon.md
-      - Minkowski 和: geometry/minkowski.md
-      - 最近点对: geometry/closest_pair.md
       - 多边形边界格点数: geometry/lattice-points.md
-      - Pick 定理: geometry/pick-theorem.md
-      - 简单多边形面积: geometry/area-of-a-simple-polygon.md
-      - 计算几何基础: geometry/basic-geometry.md
-      - 凸包优化与 Li Chao Tree: geometry/convex_hull_trick.md
-      - 最小覆盖圆: geometry/enclosing-circle.md
-      - Delaunay 三角剖分与 Voronoi 图: geometry/delaunay.md
       - 线段并集长度: geometry/length-of-segments-union.md
-      - 曼哈顿距离: geometry/manhattan-distance.md
-      - 三角形有向面积: geometry/oriented-triangle-area.md
-      - 简单多边形面积入口: geometry/area-of-simple-polygon.md
-      - 线段相交判定: geometry/check-segments-intersection.md
-      - 半平面交兼容入口: geometry/halfplane-intersection.md
-      - 扫描线寻找相交线段: geometry/intersecting_segments.md
       - 直线相交兼容入口: geometry/lines-intersection.md
+      - 曼哈顿距离: geometry/manhattan-distance.md
+      - Minkowski 和: geometry/minkowski.md
       - 最近点对兼容入口: geometry/nearest_points.md
+      - 三角形有向面积: geometry/oriented-triangle-area.md
+      - Pick 定理: geometry/pick-theorem.md
       - Pick 定理兼容入口: geometry/picks-theorem.md
-      - 线段完整交集: geometry/segments-intersection.md
       - 平面图的面: geometry/planar.md
+      - 点在凸多边形内: geometry/point-in-convex-polygon.md
+      - 点在多边形内: geometry/point-in-poly.md
       - 平面划分中的点定位: geometry/point-location.md
+      - 多边形面积: geometry/polygon-area.md
       - 由线段构造直线: geometry/segment-to-line.md
+      - 线段完整交集: geometry/segments-intersection.md
+      - 两圆公切线: geometry/tangents-to-two-circles.md
       - 垂直分解: geometry/vertical_decomposition.md
   - 博弈论:
-      - Sprague–Grundy 定理与 Nim: game_theory/sprague-grundy-nim.md
-      - 图上的博弈: game_theory/games_on_graphs.md
+      - games on graphs: game_theory/games_on_graphs.md
+      - sprague grundy nim: game_theory/sprague-grundy-nim.md
   - 序列算法:
-      - 第 k 小元素: sequences/k-th.md
-      - MEX: sequences/mex.md
-      - 最长递增子序列: sequences/longest_increasing_subsequence.md
-      - 区间最值查询（RMQ）: sequences/rmq.md
+      - k th: sequences/k-th.md
+      - longest increasing subsequence: sequences/longest_increasing_subsequence.md
+      - mex: sequences/mex.md
+      - rmq: sequences/rmq.md
   - 调度算法:
-      - 单机任务调度: schedules/schedule_one_machine.md
-      - 双机流水车间调度: schedules/schedule_two_machines.md
-      - 带截止时间的任务调度: schedules/schedule-with-completion-duration.md
+      - schedule one machine: schedules/schedule_one_machine.md
+      - schedule two machines: schedules/schedule_two_machines.md
+      - schedule with completion duration: schedules/schedule-with-completion-duration.md
   - 线性代数:
-      - 矩阵的秩: linear_algebra/rank-matrix.md
-      - Gauss–Jordan 解方程组: linear_algebra/linear-system-gauss.md
-      - 高斯消元计算行列式: linear_algebra/determinant-gauss.md
-      - LU 分解计算行列式: linear_algebra/determinant-kraut.md
+      - determinant gauss: linear_algebra/determinant-gauss.md
+      - determinant kraut: linear_algebra/determinant-kraut.md
+      - linear system gauss: linear_algebra/linear-system-gauss.md
+      - rank matrix: linear_algebra/rank-matrix.md
   - 字符串:
-      - 前缀函数与 KMP: string/prefix-function.md
-      - Z 函数: string/z-function.md
-      - 字符串哈希: string/string-hashing.md
-      - Rabin–Karp: string/rabin-karp.md
-      - Manacher: string/manacher.md
-      - Aho–Corasick 自动机: string/aho_corasick.md
-      - 后缀数组: string/suffix-array.md
-      - 后缀自动机: string/suffix-automaton.md
-      - 表达式解析: string/expression_parsing.md
-      - Lyndon 分解: string/lyndon_factorization.md
-      - Main–Lorentz 重复串算法: string/main_lorentz.md
-      - Ukkonen 后缀树: string/suffix-tree-ukkonen.md
-      - 离散对数: algebra/discrete-log.md
-      - 原根: algebra/primitive-root.md
-      - 离散根: algebra/discrete-root.md
-      - 快速傅里叶变换（FFT）: algebra/fft.md
-      - Montgomery 模乘: algebra/montgomery_multiplication.md
-      - 枚举子掩码: algebra/all-submasks.md
-      - 平衡三进制: algebra/balanced-ternary.md
-      - 阶乘中质因子指数: algebra/factorial-divisors.md
-      - 格雷码: algebra/gray-code.md
-      - Garner 算法: algebra/garners-algorithm.md
-      - 高精度整数: algebra/big-integer.md
-      - 位运算技巧: algebra/bit-manipulation.md
-      - 连分数: algebra/continued-fractions.md
-      - 模 2 的幂下的特殊快速幂: algebra/factoring-exp.md
-      - 多项式与形式幂级数: algebra/polynomial.md
-  - 组合数学:
-      - 二项式系数: combinatorics/binomial-coefficients.md
-      - Catalan 数: combinatorics/catalan-numbers.md
-      - 括号序列: combinatorics/bracket_sequences.md
-      - 容斥原理: combinatorics/inclusion-exclusion.md
-      - 隔板法: combinatorics/stars_and_bars.md
-      - 生成 K-组合: combinatorics/generating_combinations.md
-      - Burnside 引理与 Pólya 计数: combinatorics/burnside.md
-      - 标号图计数: combinatorics/counting_labeled_graphs.md
-      - 棋盘放置象: combinatorics/bishops-on-chessboard.md
-  - 动态规划:
-      - 动态规划入门: dynamic_programming/intro-to-dp.md
-      - 背包问题: dynamic_programming/knapsack.md
-      - 最长递增子序列: dynamic_programming/longest_increasing_subsequence.md
-      - 分治优化: dynamic_programming/divide-and-conquer-dp.md
-      - Knuth 优化: dynamic_programming/knuth-optimization.md
-      - 轮廓线 DP: dynamic_programming/profile-dynamics.md
-      - 最大全零子矩阵: dynamic_programming/zero_matrix.md
+      - aho corasick: string/aho_corasick.md
+      - expression parsing: string/expression_parsing.md
+      - lyndon factorization: string/lyndon_factorization.md
+      - main lorentz: string/main_lorentz.md
+      - manacher: string/manacher.md
+      - prefix function: string/prefix-function.md
+      - rabin karp: string/rabin-karp.md
+      - string hashing: string/string-hashing.md
+      - suffix array: string/suffix-array.md
+      - suffix automaton: string/suffix-automaton.md
+      - suffix tree ukkonen: string/suffix-tree-ukkonen.md
+      - z function: string/z-function.md
   - 数论与代数:
-      - 快速幂: algebra/binary-exp.md
-      - 欧几里得算法: algebra/euclid-algorithm.md
-      - 扩展欧几里得算法: algebra/extended-euclid-algorithm.md
-      - 埃拉托斯特尼筛法: algebra/sieve-of-eratosthenes.md
-      - 模逆元: algebra/module-inverse.md
-      - 欧拉函数: algebra/phi-function.md
-      - 质因数分解: algebra/factorization.md
-      - 素性测试: algebra/primality_tests.md
-      - 约数个数与约数和: algebra/divisors.md
-      - Fibonacci 数列: algebra/fibonacci-numbers.md
-      - 线性丢番图方程: algebra/linear-diophantine-equation.md
-      - 线性同余方程: algebra/linear_congruence_equation.md
-      - 中国剩余定理: algebra/chinese-remainder-theorem.md
-      - 线性筛: algebra/prime-sieve-linear.md
-      - 阶乘模质数: algebra/factorial-modulo.md
+      - all submasks: algebra/all-submasks.md
+      - balanced ternary: algebra/balanced-ternary.md
+      - big integer: algebra/big-integer.md
+      - binary exp: algebra/binary-exp.md
+      - bit manipulation: algebra/bit-manipulation.md
+      - chinese remainder theorem: algebra/chinese-remainder-theorem.md
+      - continued fractions: algebra/continued-fractions.md
+      - discrete log: algebra/discrete-log.md
+      - discrete root: algebra/discrete-root.md
+      - divisors: algebra/divisors.md
+      - euclid algorithm: algebra/euclid-algorithm.md
+      - extended euclid algorithm: algebra/extended-euclid-algorithm.md
+      - factorial divisors: algebra/factorial-divisors.md
+      - factorial modulo: algebra/factorial-modulo.md
+      - factoring exp: algebra/factoring-exp.md
+      - factorization: algebra/factorization.md
+      - fft: algebra/fft.md
+      - fibonacci numbers: algebra/fibonacci-numbers.md
+      - garners algorithm: algebra/garners-algorithm.md
+      - gray code: algebra/gray-code.md
+      - linear congruence equation: algebra/linear_congruence_equation.md
+      - linear diophantine equation: algebra/linear-diophantine-equation.md
+      - module inverse: algebra/module-inverse.md
+      - montgomery multiplication: algebra/montgomery_multiplication.md
+      - phi function: algebra/phi-function.md
+      - polynomial: algebra/polynomial.md
+      - primality tests: algebra/primality_tests.md
+      - prime sieve linear: algebra/prime-sieve-linear.md
+      - primitive root: algebra/primitive-root.md
+      - sieve of eratosthenes: algebra/sieve-of-eratosthenes.md
+  - 组合数学:
+      - binomial coefficients: combinatorics/binomial-coefficients.md
+      - bishops on chessboard: combinatorics/bishops-on-chessboard.md
+      - bracket sequences: combinatorics/bracket_sequences.md
+      - burnside: combinatorics/burnside.md
+      - catalan numbers: combinatorics/catalan-numbers.md
+      - counting labeled graphs: combinatorics/counting_labeled_graphs.md
+      - generating combinations: combinatorics/generating_combinations.md
+      - inclusion exclusion: combinatorics/inclusion-exclusion.md
+      - stars and bars: combinatorics/stars_and_bars.md
+  - 动态规划:
+      - divide and conquer dp: dynamic_programming/divide-and-conquer-dp.md
+      - intro to dp: dynamic_programming/intro-to-dp.md
+      - knapsack: dynamic_programming/knapsack.md
+      - knuth optimization: dynamic_programming/knuth-optimization.md
+      - longest increasing subsequence: dynamic_programming/longest_increasing_subsequence.md
+      - profile dynamics: dynamic_programming/profile-dynamics.md
+      - zero matrix: dynamic_programming/zero_matrix.md
   - 数值方法:
-      - 二分查找: num_methods/binary_search.md
+      - binary search: num_methods/binary_search.md
+      - roots newton: num_methods/roots_newton.md
+      - simpson integration: num_methods/simpson-integration.md
+      - simulated annealing: num_methods/simulated_annealing.md
+      - ternary search: num_methods/ternary_search.md
+  - 其他专题:
+      - 15 puzzle: others/15-puzzle.md
+      - josephus problem: others/josephus_problem.md
+      - maximum average segment: others/maximum_average_segment.md
+      - stern brocot tree farey sequences: others/stern_brocot_tree_farey_sequences.md
+      - tortoise and hare: others/tortoise_and_hare.md
 
 markdown_extensions:
   - pymdownx.arithmatex:
