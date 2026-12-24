@@ -31,6 +31,11 @@
 | Topological Sorting | 拓扑排序 |
 | Bipartite Graph | 二分图 |
 | Connected Components | 连通分量 |
+| Binary Exponentiation | 快速幂（二进制幂） |
+| Euclidean Algorithm | 欧几里得算法 |
+| Extended Euclidean Algorithm | 扩展欧几里得算法 |
+| Sieve of Eratosthenes | 埃拉托斯特尼筛法 |
+| Modular Multiplicative Inverse | 模逆元 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -55,6 +60,13 @@
 - [x] 拓扑排序
 - [x] 二分图判定
 - [x] 连通分量
+
+### 数论与代数
+- [x] 快速幂（二进制幂）
+- [x] 欧几里得算法
+- [x] 扩展欧几里得算法
+- [x] 埃拉托斯特尼筛法
+- [x] 模逆元
 
 ### 站点基础
 - [x] 中文首页、导航和 MkDocs 配置

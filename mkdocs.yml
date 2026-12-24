@@ -50,6 +50,12 @@ nav:
       - 拓扑排序: graph/topological-sort.md
       - 二分图判定: graph/bipartite-check.md
       - 连通分量: graph/search-for-connected-components.md
+  - 数论与代数:
+      - 快速幂: algebra/binary-exp.md
+      - 欧几里得算法: algebra/euclid-algorithm.md
+      - 扩展欧几里得算法: algebra/extended-euclid-algorithm.md
+      - 埃拉托斯特尼筛法: algebra/sieve-of-eratosthenes.md
+      - 模逆元: algebra/module-inverse.md
   - 数值方法:
       - 二分查找: num_methods/binary_search.md
 
