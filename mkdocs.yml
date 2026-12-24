@@ -125,6 +125,8 @@ nav:
       - 离散对数: algebra/discrete-log.md
       - 原根: algebra/primitive-root.md
       - 离散根: algebra/discrete-root.md
+      - 快速傅里叶变换（FFT）: algebra/fft.md
+      - Montgomery 模乘: algebra/montgomery_multiplication.md
   - 组合数学:
       - 二项式系数: combinatorics/binomial-coefficients.md
       - Catalan 数: combinatorics/catalan-numbers.md

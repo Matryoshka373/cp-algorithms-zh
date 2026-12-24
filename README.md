@@ -215,6 +215,10 @@
 - [x] Main–Lorentz 重复串检测
 - [x] Ukkonen 后缀树
 
+- [x] 快速傅里叶变换（FFT）
+
+- [x] Montgomery 模乘
+
 ### 组合数学
 - [x] 二项式系数
 - [x] Catalan 数
