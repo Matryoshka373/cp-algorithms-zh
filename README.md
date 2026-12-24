@@ -41,6 +41,11 @@
 | Primality Test | 素性测试 |
 | Divisor Count / Sum | 约数个数与约数和 |
 | Fibonacci Numbers | Fibonacci 数列 |
+| Linear Diophantine Equation | 线性丢番图方程 |
+| Linear Congruence | 线性同余方程 |
+| Chinese Remainder Theorem (CRT) | 中国剩余定理 |
+| Linear Sieve | 线性筛 |
+| Factorial Modulo Prime | 阶乘模质数 |
 
 代码标识符、算法逻辑和数学公式原则上保持不变；中文译名以准确、统一为优先。
 
@@ -77,6 +82,11 @@
 - [x] 素性测试
 - [x] 约数个数与约数和
 - [x] Fibonacci 数列
+- [x] 线性丢番图方程
+- [x] 线性同余方程
+- [x] 中国剩余定理
+- [x] 线性筛
+- [x] 阶乘模质数
 
 ### 站点基础
 - [x] 中文首页、导航和 MkDocs 配置

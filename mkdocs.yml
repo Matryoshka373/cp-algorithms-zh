@@ -61,6 +61,11 @@ nav:
       - 素性测试: algebra/primality_tests.md
       - 约数个数与约数和: algebra/divisors.md
       - Fibonacci 数列: algebra/fibonacci-numbers.md
+      - 线性丢番图方程: algebra/linear-diophantine-equation.md
+      - 线性同余方程: algebra/linear_congruence_equation.md
+      - 中国剩余定理: algebra/chinese-remainder-theorem.md
+      - 线性筛: algebra/prime-sieve-linear.md
+      - 阶乘模质数: algebra/factorial-modulo.md
   - 数值方法:
       - 二分查找: num_methods/binary_search.md
 
