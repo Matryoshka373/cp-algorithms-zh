@@ -75,6 +75,10 @@ nav:
       - 两圆公切线: geometry/tangents-to-two-circles.md
       - 点在凸多边形内: geometry/point-in-convex-polygon.md
       - Minkowski 和: geometry/minkowski.md
+      - 最近点对: geometry/closest_pair.md
+      - 多边形边界格点数: geometry/lattice-points.md
+      - Pick 定理: geometry/pick-theorem.md
+      - 简单多边形面积: geometry/area-of-a-simple-polygon.md
   - 博弈论:
       - Sprague–Grundy 定理与 Nim: game_theory/sprague-grundy-nim.md
       - 图上的博弈: game_theory/games_on_graphs.md

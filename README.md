@@ -88,6 +88,9 @@
 | Circle-Circle Intersection | 两圆相交 |
 | Common Tangents | 两圆公切线 |
 | Minkowski Sum | Minkowski 和 |
+| Closest Pair of Points | 最近点对 |
+| Lattice Points | 格点计数 |
+| Pick's Theorem | Pick 定理 |
 | Sprague–Grundy | SG 函数 |
 | MEX | 最小未出现非负整数 |
 | Order Statistics | 第 k 小元素 |
@@ -147,6 +150,10 @@
 - [x] 两圆公切线
 - [x] 点在凸多边形内
 - [x] Minkowski 和
+- [x] 最近点对
+- [x] 多边形边界格点数
+- [x] Pick 定理
+- [x] 简单多边形面积入口
 
 ### 博弈论
 - [x] Sprague–Grundy 定理与 Nim
