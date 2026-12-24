@@ -31,6 +31,11 @@ copyright: 原始内容及改编内容遵循 <a href="https://creativecommons.or
 
 nav:
   - 首页: index.md
+  - 项目与协作:
+      - 行为准则: code_of_conduct.md
+      - 贡献指南: contrib.md
+      - 页面预览: preview.md
+      - 标签索引: tags.md
   - 数据结构:
       - 离线删除与回滚: data_structures/deleting_in_log_n.md
       - 并查集: data_structures/disjoint_set_union.md
