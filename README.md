@@ -31,6 +31,9 @@
 | Topological Sorting | 拓扑排序 |
 | Bipartite Graph | 二分图 |
 | Connected Components | 连通分量 |
+| Treap | 树堆 / 笛卡尔树 |
+| Sqrt Tree | 平方树 |
+| Rollback Data Structure | 可回滚数据结构 |
 | Binary Exponentiation | 快速幂（二进制幂） |
 | Euclidean Algorithm | 欧几里得算法 |
 | Extended Euclidean Algorithm | 扩展欧几里得算法 |
@@ -84,6 +87,11 @@
 - [x] 线段树基础
 - [x] 稀疏表
 - [x] 分块（平方分解）
+- [x] 最小栈与最小队列
+- [x] 随机化可并堆
+- [x] 离线删除与回滚
+- [x] Sqrt Tree
+- [x] Treap（树堆）
 - [x] 广度优先搜索（BFS）
 - [x] 0-1 BFS
 - [x] 深度优先搜索（DFS）
@@ -135,6 +143,8 @@
 - [x] 最长递增子序列（LIS）
 - [x] 分治优化
 - [x] Knuth 优化
+- [x] 轮廓线 DP
+- [x] 最大全零子矩阵
 
 ### 数论与代数
 - [x] 快速幂（二进制幂）

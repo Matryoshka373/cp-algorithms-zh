@@ -37,6 +37,11 @@ nav:
       - 线段树: data_structures/segment_tree.md
       - 稀疏表: data_structures/sparse-table.md
       - 分块: data_structures/sqrt_decomposition.md
+      - 最小栈与最小队列: data_structures/stack_queue_modification.md
+      - 随机化可并堆: data_structures/randomized_heap.md
+      - 离线删除与回滚: data_structures/deleting_in_log_n.md
+      - Sqrt Tree: data_structures/sqrt-tree.md
+      - Treap（树堆）: data_structures/treap.md
   - 图论:
       - 广度优先搜索（BFS）: graph/breadth-first-search.md
       - 0-1 BFS: graph/01_bfs.md
@@ -84,6 +89,8 @@ nav:
       - 最长递增子序列: dynamic_programming/longest_increasing_subsequence.md
       - 分治优化: dynamic_programming/divide-and-conquer-dp.md
       - Knuth 优化: dynamic_programming/knuth-optimization.md
+      - 轮廓线 DP: dynamic_programming/profile-dynamics.md
+      - 最大全零子矩阵: dynamic_programming/zero_matrix.md
   - 数论与代数:
       - 快速幂: algebra/binary-exp.md
       - 欧几里得算法: algebra/euclid-algorithm.md
